@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El silencio de la ciudad blanca · La Trastienda, librería de novela negra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Volver al inicio">
+      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 12H5M12 19l-7-7 7-7"></path>
+      </svg>
+    </a>
+  </header>
+
+  <main class="book-detail">
+    <div class="book-cover-wrap">
+      <span class="badge badge--featured">Más vendido</span>
+      <img class="card-cover" src="img/silencio-ciudad-blanca.svg" alt="" width="60" height="90">
+    </div>
+
+    <h1>El silencio de la ciudad blanca</h1>
+    <p class="book-author">Eva García Sáenz de Urturi</p>
+    <p class="book-price">20,90 €</p>
+    <button type="button" class="btn-primary" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+
+    <section class="book-synopsis" aria-labelledby="titulo-sinopsis">
+      <h2 id="titulo-sinopsis">Sinopsis</h2>
+      <p>Vitoria vuelve a temblar. Veinte años después de una serie de crímenes rituales que conmocionaron la ciudad, los asesinatos se repiten con la misma escenografía en los lugares más emblemáticos del casco antiguo.</p>
+      <p>El inspector Unai López de Ayala, conocido como Kraken, tendrá que adelantarse al asesino mientras el principal sospechoso del caso original está a punto de salir de prisión.</p>
+    </section>
+
+    <section aria-labelledby="titulo-ficha">
+      <h2 id="titulo-ficha">Ficha técnica</h2>
+      <ul class="book-specs">
+        <li>ISBN: 978-84-0000-000-0</li>
+        <li>Páginas: 480</li>
+        <li>Editorial: Planeta</li>
+        <li>Encuadernación: tapa blanda</li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+    <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+    <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+    <a class="btn-primary" href="carrito.html">Ir a la cesta</a>
+    <form method="dialog">
+      <button type="submit">Seguir comprando</button>
+    </form>
+  </dialog>
+</body>
+</html>
